@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <main>
+      <section class="weather-card">
+        <h2 id="location">City Name</h2>
+        <div class="weather-container">
+          <p id="main-temperature">Temperature: -- °C</p>
+          <img
+            id="weather-icon"
+            class="weather-icon"
+            src=""
+            alt="Weather Icon"
+          />
+          <p class="weather-main" id="weather-main"></p>
+        </div>
+        <hr />
+        <section class="details">
+          <div class="details-container">
+            <p id="humidity" class="humidity">Humidity: -- %</p>
+            <p id="feels-like">Weather Description</p>
+          </div>
+          <div class="wind-container">
+            <p id="wind">Wind Speed: -- m/s</p>
+            <p id="wind-gust">Wind Gust: -- m/s</p>
+          </div>
+        </section>
+        <hr />
+        <div class="options-container">
+          <label for="selected-city">Weather for: </label>
+          <select id="selected-city" class="selected-city">
+            <option value="" selected></option>
+            <option value="new york">New York</option>
+            <option value="los angeles">Los Angeles</option>
+            <option value="chicago">Chicago</option>
+            <option value="Paris">Paris</option>
+            <option value="tokyo">Tokyo</option>
+            <option value="london">London</option>
+          </select>
+
+          <button type="button" id="get-weather-btn" class="get-weather-btn">
+            Get Weather
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script src="app.js"></script>
+</html>
